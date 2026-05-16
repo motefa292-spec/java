@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Java Final Mock Exam Website</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #020617, #111827, #1e293b);
+      color: #f8fafc;
+      line-height: 1.7;
+    }
+
+    header {
+      text-align: center;
+      padding: 45px 20px;
+      background: rgba(255, 255, 255, 0.06);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    header h1 {
+      color: #facc15;
+      font-size: 38px;
+    }
+
+    header p {
+      color: #cbd5e1;
+      margin-top: 10px;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1200px;
+      margin: 35px auto;
+    }
+
+    .info,
+    .card {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 25px;
+      margin-bottom: 28px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+    }
+
+    h2 {
+      color: #facc15;
+      margin-bottom: 18px;
+    }
+
+    h3 {
+      color: #93c5fd;
+      margin: 22px 0 10px;
+    }
+
+    .marks {
+      color: #22c55e;
+      font-weight: bold;
+    }
+
+    ol,
+    ul {
+      margin-left: 25px;
+    }
+
+    pre {
+      background: #020617;
+      color: #e5e7eb;
+      padding: 18px;
+      border-radius: 14px;
+      overflow-x: auto;
+      margin: 14px 0;
+      border: 1px solid #334155;
+    }
+
+    code {
+      font-family: Consolas, monospace;
+      font-size: 15px;
+    }
+
+    .btn {
+      margin-top: 10px;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 10px;
+      background: #facc15;
+      color: #111827;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #fde047;
+      transform: scale(1.04);
+    }
+
+    .answer {
+      display: none;
+      margin-top: 15px;
+      background: #052e16;
+      color: #dcfce7;
+      border-left: 5px solid #22c55e;
+      padding: 16px;
+      border-radius: 12px;
+    }
+
+    .note {
+      background: #172554;
+      border-left: 5px solid #60a5fa;
+      padding: 14px;
+      border-radius: 12px;
+      margin-top: 15px;
+      color: #dbeafe;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #020617;
+      color: #cbd5e1;
+      margin-top: 40px;
+    }
+
+    @media(max-width: 600px) {
+      header h1 {
+        font-size: 27px;
+      }
+
+      .card,
+      .info {
+        padding: 18px;
+      }
+
+      code {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Programming in Java</h1>
+  <p>Full Mock Final Exam Website with Hard Tracing Questions</p>
+</header>
+
+<div class="container">
+
+  <div class="info">
+    <h2>Exam Information</h2>
+    <p><strong>Time:</strong> 2 Hours</p>
+    <p><strong>Total Marks:</strong> 100 Marks</p>
+    <p><strong>Instructions:</strong> Answer all questions. Predict outputs carefully. Some questions may contain compile-time errors.</p>
+  </div>
+
+  <div class="card">
+    <h2>Q1) Short Answer Questions <span class="marks">[15 Marks]</span></h2>
+
+    <ol>
+      <li>What is the keyword used to make a variable belong to the class, not objects?</li>
+      <li>What is the memory area used to store local variables and method parameters?</li>
+      <li>What is the memory area used to store objects created by <code>new</code>?</li>
+      <li>What is the JVM part responsible for deleting unreferenced objects?</li>
+      <li>What is the method called before an object is destroyed?</li>
+      <li>What keyword is used to call the parent class constructor?</li>
+      <li>What keyword is used to create a constant variable?</li>
+      <li>What is the difference between <code>throw</code> and <code>throws</code>?</li>
+      <li>What Java 8 keyword allows a method body inside an interface?</li>
+      <li>What Java 8 method iterates over a collection using lambda?</li>
+      <li>What Java 8 method removes items based on a condition?</li>
+      <li>What interface is used for object serialization?</li>
+      <li>What interface is implemented by <code>TimerTask</code>?</li>
+      <li>What relationship keyword is used between class and interface?</li>
+      <li>What operator checks if an object belongs to a class or interface?</li>
+    </ol>
+
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+
+    <div class="answer">
+      <ol>
+        <li><code>static</code></li>
+        <li>Stack</li>
+        <li>Heap</li>
+        <li>Garbage Collector</li>
+        <li><code>finalize()</code></li>
+        <li><code>super</code></li>
+        <li><code>final</code></li>
+        <li><code>throw</code> creates/throws exception object. <code>throws</code> declares that a method may throw exception.</li>
+        <li><code>default</code></li>
+        <li><code>forEach()</code></li>
+        <li><code>removeIf()</code></li>
+        <li><code>Serializable</code></li>
+        <li><code>Runnable</code></li>
+        <li><code>implements</code></li>
+        <li><code>instanceof</code></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Q2) Hard Code Tracing Questions <span class="marks">[45 Marks]</span></h2>
+
+    <h3>1) byte range</h3>
+<pre><code>public class Main {
+    public static void main(String[] args) {
+        byte b = 130;
+        System.out.println(b);
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">Compile-time error. <code>byte</code> range is from -128 to 127.</div>
+
+    <h3>2) short range</h3>
+<pre><code>public class Main {
+    public static void main(String[] args) {
+        short s = 32767;
+        s++;
+        System.out.println(s);
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>-32768</code></pre>
+Because <code>short</code> overflows after 32767.
+    </div>
+
+    <h3>3) Integer equals</h3>
+<pre><code>public class Main {
+    public static void main(String[] args) {
+        Integer x = 55;
+        int y = 55;
+
+        System.out.println(x.equals(y));
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>true</code></pre>
+<code>y</code> is autoboxed to Integer, then values are compared.
+    </div>
+
+    <h3>4) Integer cache hard question</h3>
+<pre><code>public class Main {
+    public static void main(String[] args) {
+        Integer a = 127;
+        Integer b = 127;
+
+        Integer x = 128;
+        Integer y = 128;
+
+        System.out.println(a == b);
+        System.out.println(x == y);
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>true
+false</code></pre>
+Java caches Integer values from -128 to 127.
+    </div>
+
+    <h3>5) String comparison</h3>
+<pre><code>public class Main {
+    public static void main(String[] args) {
+        String a = "Java";
+        String b = new String("Java");
+
+        System.out.println(a == b);
+        System.out.println(a.equals(b));
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>false
+true</code></pre>
+<code>==</code> compares reference. <code>equals()</code> compares value.
+    </div>
+
+    <h3>6) Nested ternary</h3>
+<pre><code>public class Main {
+    public static void main(String[] args) {
+        int x = 18;
+
+        String result = (x &lt; 10) ? "Small" :
+                        (x &lt; 20) ? "Medium" :
+                        (x &lt; 30) ? "Large" :
+                        "Huge";
+
+        System.out.println(result);
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>Medium</code></pre>
+    </div>
+
+    <h3>7) Uninitialized local variable</h3>
+<pre><code>public class Main {
+    public static void main(String[] args) {
+        int x;
+        System.out.println(x);
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">Compile-time error. Local variables must be initialized before use.</div>
+
+    <h3>8) Instance variable default value</h3>
+<pre><code>public class Main {
+    int x;
+    String name;
+
+    public static void main(String[] args) {
+        Main obj = new Main();
+
+        System.out.println(obj.x);
+        System.out.println(obj.name);
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>0
+null</code></pre>
+Instance variables get default values.
+    </div>
+
+    <h3>9) removeRange problem</h3>
+<pre><code>import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        ArrayList&lt;String&gt; list =
+            new ArrayList&lt;&gt;(Arrays.asList("A", "B", "C", "D"));
+
+        list.removeRange(1, 3);
+
+        System.out.println(list);
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+Compile-time error. <code>removeRange()</code> is protected in ArrayList.<br>
+Correct:
+<pre><code>list.subList(1, 3).clear();</code></pre>
+    </div>
+
+    <h3>10) removeIf lambda</h3>
+<pre><code>import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        ArrayList&lt;Integer&gt; nums =
+            new ArrayList&lt;&gt;(Arrays.asList(4, 7, 10, 13, 16));
+
+        nums.removeIf(n -&gt; n % 2 == 0);
+
+        System.out.println(nums);
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>[7, 13]</code></pre>
+Even numbers are removed.
+    </div>
+
+    <h3>11) removeIf harder condition</h3>
+<pre><code>import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        ArrayList&lt;Integer&gt; list =
+            new ArrayList&lt;&gt;(Arrays.asList(2, 5, 8, 11, 14, 17));
+
+        list.removeIf(n -&gt; n &gt; 7 &amp;&amp; n &lt; 15);
+
+        System.out.println(list);
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>[2, 5, 17]</code></pre>
+8, 11, and 14 are removed.
+    </div>
+
+    <h3>12) RHS exception first</h3>
+<pre><code>public class Main {
+    public static void main(String[] args) {
+        try {
+            int arr[] = new int[3];
+            arr[10] = 50 / 0;
+            System.out.println("Done");
+        }
+        catch(ArrayIndexOutOfBoundsException e) {
+            System.out.println("Array Error");
+        }
+        catch(ArithmeticException e) {
+            System.out.println("Math Error");
+        }
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>Math Error</code></pre>
+The right side <code>50 / 0</code> is evaluated first.
+    </div>
+
+    <h3>13) Array exception first</h3>
+<pre><code>public class Main {
+    public static void main(String[] args) {
+        try {
+            int arr[] = new int[3];
+            arr[10] = 50;
+            System.out.println("Done");
+        }
+        catch(ArrayIndexOutOfBoundsException e) {
+            System.out.println("Array Error");
+        }
+        catch(ArithmeticException e) {
+            System.out.println("Math Error");
+        }
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>Array Error</code></pre>
+Here there is no division by zero.
+    </div>
+
+    <h3>14) catch order compile error</h3>
+<pre><code>public class Main {
+    public static void main(String[] args) {
+        try {
+            int x = 10 / 0;
+        }
+        catch(Exception e) {
+            System.out.println("General");
+        }
+        catch(ArithmeticException e) {
+            System.out.println("Math");
+        }
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+Compile-time error. The <code>ArithmeticException</code> catch is unreachable because <code>Exception</code> catches it first.
+    </div>
+
+    <h3>15) finally block</h3>
+<pre><code>public class Main {
+    public static void main(String[] args) {
+        try {
+            System.out.println("Try");
+            int x = 5 / 0;
+        }
+        catch(ArithmeticException e) {
+            System.out.println("Catch");
+        }
+        finally {
+            System.out.println("Finally");
+        }
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>Try
+Catch
+Finally</code></pre>
+    </div>
+
+    <h3>16) Constructor chaining</h3>
+<pre><code>class A {
+    A() {
+        System.out.println("A");
+    }
+}
+
+class B extends A {
+    B() {
+        this(10);
+        System.out.println("B");
+    }
+
+    B(int x) {
+        System.out.println(x);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        new B();
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>A
+10
+B</code></pre>
+<code>B()</code> calls <code>B(10)</code>, and <code>B(10)</code> automatically calls <code>super()</code>.
+    </div>
+
+    <h3>17) Constructor compile error</h3>
+<pre><code>class Parent {
+    Parent(String name) {
+        System.out.println(name);
+    }
+}
+
+class Child extends Parent {
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Child c = new Child();
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+Compile-time error. Child default constructor tries to call <code>super()</code>, but Parent has no no-argument constructor.
+    </div>
+
+    <h3>18) Class wins over interface default</h3>
+<pre><code>class A {
+    void show() {
+        System.out.println("Class A");
+    }
+}
+
+interface B {
+    default void show() {
+        System.out.println("Interface B");
+    }
+}
+
+class C extends A implements B {
+}
+
+public class Main {
+    public static void main(String[] args) {
+        C obj = new C();
+        obj.show();
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>Class A</code></pre>
+Class method wins over interface default method.
+    </div>
+
+    <h3>19) instanceof marker interface</h3>
+<pre><code>interface Marker { }
+
+class Student implements Marker { }
+
+class Teacher { }
+
+public class Main {
+    public static void main(String[] args) {
+        Student s = new Student();
+        Teacher t = new Teacher();
+
+        System.out.println(s instanceof Marker);
+        System.out.println(t instanceof Marker);
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>true
+false</code></pre>
+    </div>
+
+    <h3>20) Static variable</h3>
+<pre><code>class Counter {
+    static int count = 0;
+
+    Counter() {
+        count++;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        new Counter();
+        new Counter();
+        new Counter();
+
+        System.out.println(Counter.count);
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>3</code></pre>
+Static variable is shared by all objects.
+    </div>
+
+    <h3>21) Static and instance variables</h3>
+<pre><code>class Test {
+    static int x = 0;
+    int y = 0;
+
+    Test() {
+        x++;
+        y++;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Test a = new Test();
+        Test b = new Test();
+
+        System.out.println(a.x);
+        System.out.println(a.y);
+        System.out.println(b.x);
+        System.out.println(b.y);
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>2
+1
+2
+1</code></pre>
+<code>x</code> is shared. <code>y</code> is separate for each object.
+    </div>
+
+    <h3>22) Method overriding</h3>
+<pre><code>class Parent {
+    void print() {
+        System.out.println("Parent");
+    }
+}
+
+class Child extends Parent {
+    void print() {
+        System.out.println("Child");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Parent obj = new Child();
+        obj.print();
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>Child</code></pre>
+Runtime polymorphism calls the child overridden method.
+    </div>
+
+    <h3>23) Method overloading</h3>
+<pre><code>class Test {
+    void show(int x) {
+        System.out.println("int");
+    }
+
+    void show(double x) {
+        System.out.println("double");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Test t = new Test();
+
+        t.show(5);
+        t.show(5.5);
+        t.show('A');
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+<pre><code>int
+double
+int</code></pre>
+<code>'A'</code> is a char and can be promoted to int.
+    </div>
+
+    <h3>24) Logical operators</h3>
+<pre><code>public class Main {
+    public static void main(String[] args) {
+        System.out.println(false &amp;&amp; (10 / 0 == 0));
+        System.out.println(false &amp; (10 / 0 == 0));
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+First line prints:
+<pre><code>false</code></pre>
+Then the second line causes:
+<pre><code>ArithmeticException: / by zero</code></pre>
+<code>&amp;&amp;</code> short-circuits, but <code>&amp;</code> checks both sides.
+    </div>
+
+    <h3>25) OR short circuit</h3>
+<pre><code>public class Main {
+    public static void main(String[] args) {
+        System.out.println(true || (10 / 0 == 0));
+        System.out.println(true | (10 / 0 == 0));
+    }
+}</code></pre>
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+    <div class="answer">
+First line prints:
+<pre><code>true</code></pre>
+Then the second line causes:
+<pre><code>ArithmeticException: / by zero</code></pre>
+<code>||</code> short-circuits, but <code>|</code> checks both sides.
+    </div>
+
+  </div>
+
+  <div class="card">
+    <h2>Q3) Debugging and Fixing Code <span class="marks">[10 Marks]</span></h2>
+
+    <p>Find the problems and rewrite the code correctly.</p>
+
+<pre><code>import java.util.ArrayList;
+
+public class Main {
+    public static void main(String[] args) {
+
+        ArrayList&lt;Integer&gt; list =
+            new ArrayList(Arrays.asList(1, 2, 3, 4, 5));
+
+        list.removeRange(0, 2);
+
+        System.out.println(list);
+    }
+}</code></pre>
+
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+
+    <div class="answer">
+Problems:
+<ol>
+  <li><code>Arrays</code> is used but not imported.</li>
+  <li><code>removeRange()</code> is protected.</li>
+</ol>
+
+Correct code:
+<pre><code>import java.util.ArrayList;
+import java.util.Arrays;
+
+public class Main {
+    public static void main(String[] args) {
+
+        ArrayList&lt;Integer&gt; list =
+            new ArrayList&lt;&gt;(Arrays.asList(1, 2, 3, 4, 5));
+
+        list.subList(0, 2).clear();
+
+        System.out.println(list);
+    }
+}</code></pre>
+
+Output:
+<pre><code>[3, 4, 5]</code></pre>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Q4) Applet Programming Question <span class="marks">[10 Marks]</span></h2>
+
+    <p>
+      Develop an Applet in Java that receives an integer in one text field,
+      calculates its factorial, and displays the result in another text field when
+      the button named <strong>Compute</strong> is clicked.
+    </p>
+
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+
+    <div class="answer">
+<pre><code>import java.applet.Applet;
+import java.awt.*;
+import java.awt.event.*;
+
+public class FactorialApplet extends Applet implements ActionListener {
+
+    Label l1, l2;
+    TextField t1, t2;
+    Button btn;
+
+    public void init() {
+
+        l1 = new Label("Enter any Number:");
+        t1 = new TextField(10);
+
+        l2 = new Label("Factorial of Num:");
+        t2 = new TextField(10);
+
+        btn = new Button("Compute");
+
+        add(l1);
+        add(t1);
+        add(l2);
+        add(t2);
+        add(btn);
+
+        btn.addActionListener(this);
+    }
+
+    public void actionPerformed(ActionEvent e) {
+
+        int num = Integer.parseInt(t1.getText());
+
+        long fact = 1;
+
+        for(int i = 1; i &lt;= num; i++) {
+            fact = fact * i;
+        }
+
+        t2.setText(String.valueOf(fact));
+    }
+}</code></pre>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Q5) Custom Exception Propagator <span class="marks">[10 Marks]</span></h2>
+
+    <p>
+      Write a Java program that accepts only valid exam marks between
+      <strong>0 and 100</strong>. If the mark is outside this range, throw a custom exception.
+    </p>
+
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+
+    <div class="answer">
+<pre><code>import java.util.Scanner;
+
+class MarkOutOfRangeException extends Exception {
+
+    MarkOutOfRangeException(String message) {
+        super(message);
+    }
+}
+
+class MarkValidator {
+
+    static void validateMark(int mark) throws MarkOutOfRangeException {
+
+        if(mark &lt; 0 || mark &gt; 100) {
+            throw new MarkOutOfRangeException("Mark must be between 0 and 100");
+        }
+
+        System.out.println("Valid mark: " + mark);
+    }
+}
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter mark: ");
+        int mark = input.nextInt();
+
+        try {
+            MarkValidator.validateMark(mark);
+        }
+
+        catch(MarkOutOfRangeException e) {
+            System.out.println("Error: " + e.getMessage());
+        }
+    }
+}</code></pre>
+
+      <div class="note">
+        The exception propagator is:
+        <br>
+        <code>validateMark(int mark) throws MarkOutOfRangeException</code>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Q6) Interface + File I/O Scenario <span class="marks">[20 Marks]</span></h2>
+
+    <p>
+      Consider you are building a bookstore system with two classes:
+      <strong>FictionBook</strong> and <strong>ScientificBook</strong>.
+    </p>
+
+    <ul>
+      <li>Fiction books have 20% discount.</li>
+      <li>Scientific books have 30% discount.</li>
+      <li>Each book has: <code>bookName</code>, <code>ISBN</code>, and <code>bookPrice</code>.</li>
+      <li>Write the FictionBook object to a file.</li>
+    </ul>
+
+    <button class="btn" onclick="toggle(this)">Show Answer</button>
+
+    <div class="answer">
+<pre><code>import java.io.*;
+
+interface Discountable {
+    double discountAmount();
+}
+
+class FictionBook implements Discountable, Serializable {
+
+    String bookName;
+    String ISBN;
+    double bookPrice;
+
+    FictionBook(String bookName, String ISBN, double bookPrice) {
+        this.bookName = bookName;
+        this.ISBN = ISBN;
+        this.bookPrice = bookPrice;
+    }
+
+    public double discountAmount() {
+        return bookPrice * 0.20;
+    }
+}
+
+class ScientificBook implements Discountable {
+
+    String bookName;
+    String ISBN;
+    double bookPrice;
+
+    ScientificBook(String bookName, String ISBN, double bookPrice) {
+        this.bookName = bookName;
+        this.ISBN = ISBN;
+        this.bookPrice = bookPrice;
+    }
+
+    public double discountAmount() {
+        return bookPrice * 0.30;
+    }
+}
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        FictionBook f =
+            new FictionBook("The Novel", "F123", 200);
+
+        ScientificBook s =
+            new ScientificBook("Physics Book", "S456", 300);
+
+        System.out.println("Fiction discount = " + f.discountAmount());
+        System.out.println("Scientific discount = " + s.discountAmount());
+
+        try {
+            ObjectOutputStream out =
+                new ObjectOutputStream(new FileOutputStream("fiction.dat"));
+
+            out.writeObject(f);
+            out.close();
+
+            System.out.println("FictionBook object saved successfully");
+        }
+
+        catch(IOException e) {
+            System.out.println(e);
+        }
+    }
+}</code></pre>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  Java Final Mock Exam Website
+</footer>
+
+<script>
+  function toggle(btn) {
+    let answer = btn.nextElementSibling;
+
+    if(answer.style.display === "block") {
+      answer.style.display = "none";
+      btn.innerHTML = "Show Answer";
+    } else {
+      answer.style.display = "block";
+      btn.innerHTML = "Hide Answer";
+    }
+  }
+</script>
+
+</body>
+</html>
